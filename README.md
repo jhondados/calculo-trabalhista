@@ -1,5 +1,7 @@
 # ⚖️ Cálculo Trabalhista Automatizado
 
+> 📚 **Study project · simulated data.** Built to explore the architecture and trade-offs; figures shown come from simulated scenarios, not from client results. Live demo: https://jhondados.github.io/portfolio/demos/calculo-trabalhista/
+
 > Cálculo trabalhista automatizado com IA. Computa verbas rescisórias, horas extras e FGTS conforme CLT, com explicação fundamentada.
 
 **🌐 Demo ao vivo (web app interativo):** https://jhondados.github.io/calculo-trabalhista/
